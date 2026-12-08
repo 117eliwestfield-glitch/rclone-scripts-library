@@ -3,9 +3,38 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy</title>
+  <title>Privacy Policy</title>
 </head>
 <body>
-  <p>Personal library of rclone scripts I use in my home lab. No data is collected or shared. No secrets uploaded, all scripts should be sanitized before pushing to this public repository.</p>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p><strong>Last updated: December 8, 2026</strong></p>
+
+    <p>This policy covers "home-backup rclone", a personal, single-user tool. It is operated by me (Eli Westfield) and used only with my own Google account. It is not offered to anyone else.</p>
+
+    <h2>What Google user data the app accesses</h2>
+    <p>The app uses the Google Drive API (scope <code>https://www.googleapis.com/auth/drive</code>) through the open-source tool rclone. It accesses only files and folders in the Google Drive of the account that authorized it. That account is mine.</p>
+
+    <h2>How the data is used</h2>
+    <p>The app uploads encrypted backup archives of my own home-lab systems to a folder in my own Google Drive, lists that folder, and deletes older backup copies in it to stay within my storage quota. It does not read, analyze or use Drive content for any other purpose.</p>
+
+    <h2>Collection, storage and sharing</h2>
+    <ul>
+      <li>The developer and the user are the same person. No data of any other person is collected or processed.</li>
+      <li>Drive data is not sold, shared, transferred or disclosed to any third party.</li>
+      <li>Drive data is not used for advertising, analytics, profiling or training machine-learning models.</li>
+      <li>The OAuth refresh token is stored only in a root-only configuration file on a server in my home. Backup contents are encrypted with rclone crypt before they are uploaded.</li>
+      <li>No Drive data is stored anywhere except on my own devices and in my own Drive.</li>
+    </ul>
+
+    <h2>Retention and deletion</h2>
+    <p>Backups stay in my Drive until my retention rules delete them or I delete them myself. I can revoke the app's access at any time at <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>, which stops all further access.</p>
+
+    <h2>Google API Services User Data Policy</h2>
+    <p>The use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+    <h2>Contact</h2>
+    <p>Questions: <code>&lt;your email address&gt;</code></p>
+  </main>
 </body>
 </html>
